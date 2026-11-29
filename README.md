@@ -14,7 +14,7 @@ A comprehensive collection of my LeetCode journey, algorithm practice, and inter
 ![Medium](https://img.shields.io/badge/Medium-339-f0ad4e?style=flat-square)
 ![Hard](https://img.shields.io/badge/Hard-118-d9534f?style=flat-square)
 
-**Acceptance Rate:** 81.6% | **Ranking:** 127,073 | **Contribution Points:** 3,864
+**Acceptance Rate:** 81.6% | **Ranking:** 127,131 | **Contribution Points:** 3,864
 <!-- LEETCODE_STATS:END -->
 
 > 📅 **Last Updated:** Auto-updated daily via GitHub Actions
@@ -62,12 +62,12 @@ Additional practice problems and miscellaneous challenges.
 ## 🎯 Progress Tracking
 
 ```
-Total Problems: 4,124
+Total Problems: 4,128
 Solved: 640 (15.5%)
 
-Easy:     183/978   (18.7%)  ███░░░░░░░░░░░░░░░░░
-Medium:  339/2,152 (15.8%)  ███░░░░░░░░░░░░░░░░░
-Hard:     118/994   (11.9%)  ██░░░░░░░░░░░░░░░░░░
+Easy:     183/979   (18.7%)  ███░░░░░░░░░░░░░░░░░
+Medium:  339/2,154 (15.7%)  ███░░░░░░░░░░░░░░░░░
+Hard:     118/995   (11.9%)  ██░░░░░░░░░░░░░░░░░░
 ```
 
 ---
@@ -121,6 +121,6 @@ This repository follows a structured approach to mastering data structures and a
 
 **Happy Coding! 🚀**
 
-*Last auto-updated: <!-- LAST_UPDATE:START -->2026-11-28<!-- LAST_UPDATE:END -->*
+*Last auto-updated: <!-- LAST_UPDATE:START -->2026-11-29<!-- LAST_UPDATE:END -->*
 
 </div>
