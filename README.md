@@ -10,11 +10,11 @@ A comprehensive collection of my LeetCode journey, algorithm practice, and inter
 
 <!-- LEETCODE_STATS:START -->
 ![Total Solved](https://img.shields.io/badge/Total_Solved-640-brightgreen?style=flat-square)
-![Easy](https://img.shields.io/badge/Easy-183-5cb85c?style=flat-square)
-![Medium](https://img.shields.io/badge/Medium-339-f0ad4e?style=flat-square)
+![Easy](https://img.shields.io/badge/Easy-182-5cb85c?style=flat-square)
+![Medium](https://img.shields.io/badge/Medium-340-f0ad4e?style=flat-square)
 ![Hard](https://img.shields.io/badge/Hard-118-d9534f?style=flat-square)
 
-**Acceptance Rate:** 81.6% | **Ranking:** 127,364 | **Contribution Points:** 3,864
+**Acceptance Rate:** 81.6% | **Ranking:** 127,416 | **Contribution Points:** 3,864
 <!-- LEETCODE_STATS:END -->
 
 > 📅 **Last Updated:** Auto-updated daily via GitHub Actions
@@ -65,8 +65,8 @@ Additional practice problems and miscellaneous challenges.
 Total Problems: 4,129
 Solved: 640 (15.5%)
 
-Easy:     183/979   (18.7%)  ███░░░░░░░░░░░░░░░░░
-Medium:  339/2,154 (15.7%)  ███░░░░░░░░░░░░░░░░░
+Easy:     182/978   (18.6%)  ███░░░░░░░░░░░░░░░░░
+Medium:  340/2,155 (15.8%)  ███░░░░░░░░░░░░░░░░░
 Hard:     118/996   (11.8%)  ██░░░░░░░░░░░░░░░░░░
 ```
 
@@ -121,6 +121,6 @@ This repository follows a structured approach to mastering data structures and a
 
 **Happy Coding! 🚀**
 
-*Last auto-updated: <!-- LAST_UPDATE:START -->2026-12-01<!-- LAST_UPDATE:END -->*
+*Last auto-updated: <!-- LAST_UPDATE:START -->2026-12-02<!-- LAST_UPDATE:END -->*
 
 </div>
